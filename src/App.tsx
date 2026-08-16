@@ -552,9 +552,9 @@ export default function App() {
       {/* top bar */}
       <header className="flex flex-wrap items-center gap-3 border-b border-slate-800 bg-slate-900/70 px-4 py-3 backdrop-blur">
         <div className="mr-2">
-          <h1 className="text-sm font-semibold tracking-tight">PNG Color Manipulation Tool</h1>
+          <h1 className="text-sm font-semibold tracking-tight">PNG Lab</h1>
           <p className="text-[11px] text-slate-400">
-            Pick · paint · erase · zoom · undo — built for logo cleanup
+            Pick · paint · erase · zoom · undo — built for simple logo editing.
           </p>
         </div>
 
